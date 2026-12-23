@@ -1,0 +1,6 @@
+{
+  "name": "RAMIS — رامیس | بوتیک لباس شب و مجلسی",
+  "description": "بوتیک لوکس لباس شب، مجلسی و نامزدی رامیس؛ شکوهی که ماندگار می‌شود.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
